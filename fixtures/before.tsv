@@ -1,0 +1,5 @@
+sale_id	day	region	amount_minor
+SALE-A	2026-01-10	West	12500
+SALE-B	2026-01-10	West	2500
+SALE-C	2026-01-11	East	4000
+SALE-D	2026-01-12	North	9000
