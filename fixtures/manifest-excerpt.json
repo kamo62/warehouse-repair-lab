@@ -1,0 +1,10 @@
+{
+  "metadata": {"dbt_schema_version": "https://schemas.getdbt.com/dbt/manifest/v12.json"},
+  "nodes": {
+    "model.lab.sales_clean": {"unique_id": "model.lab.sales_clean", "depends_on": {"nodes": ["source.lab.pos.sales"]}},
+    "model.lab.customer_region": {"unique_id": "model.lab.customer_region", "depends_on": {"nodes": ["source.lab.crm.customers"]}},
+    "model.lab.sales_joined": {"unique_id": "model.lab.sales_joined", "depends_on": {"nodes": ["model.lab.sales_clean", "model.lab.customer_region"]}},
+    "model.lab.sales_daily": {"unique_id": "model.lab.sales_daily", "depends_on": {"nodes": ["model.lab.sales_joined"]}},
+    "model.lab.region_report": {"unique_id": "model.lab.region_report", "depends_on": {"nodes": ["model.lab.sales_daily"]}}
+  }
+}
